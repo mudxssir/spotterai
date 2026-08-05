@@ -1,0 +1,16 @@
+{
+    "friday_trap_rpm": 2.3042669393986817,
+    "tuesday_mid_rpm": 2.2942035037066657,
+    "friday_premium": 0.010063435692015954,
+    "california_equipment_share": {
+        "Dry Van": 0.5737028301886793,
+        "Reefer": 0.24911556603773585,
+        "Flatbed": 0.1771816037735849
+    },
+    "texas_equipment_share": {
+        "Dry Van": 0.5702798824802845,
+        "Reefer": 0.2526673882789547,
+        "Flatbed": 0.1770527292407608
+    },
+    "ca_reefer_premium": -0.20808700196094332
+}

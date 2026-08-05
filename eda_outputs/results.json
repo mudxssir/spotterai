@@ -1,0 +1,134 @@
+{
+    "module_1": {
+        "train_shape": [
+            48000,
+            14
+        ],
+        "val_shape": [
+            12000,
+            13
+        ],
+        "train_missing": {
+            "load_id": 0,
+            "pickup": 0,
+            "delivery": 0,
+            "pickup_lat": 0,
+            "pickup_lon": 0,
+            "delivery_lat": 0,
+            "delivery_lon": 0,
+            "distance": 0,
+            "equipment": 0,
+            "weight": 300,
+            "date": 0,
+            "market_index": 374,
+            "quote_signal": 0,
+            "posted_rate": 0
+        },
+        "val_missing": {
+            "load_id": 0,
+            "pickup": 0,
+            "delivery": 0,
+            "pickup_lat": 0,
+            "pickup_lon": 0,
+            "delivery_lat": 0,
+            "delivery_lon": 0,
+            "distance": 0,
+            "equipment": 0,
+            "weight": 165,
+            "date": 0,
+            "market_index": 249,
+            "quote_signal": 0
+        },
+        "dtypes": {
+            "load_id": "object",
+            "pickup": "object",
+            "delivery": "object",
+            "pickup_lat": "float64",
+            "pickup_lon": "float64",
+            "delivery_lat": "float64",
+            "delivery_lon": "float64",
+            "distance": "float64",
+            "equipment": "object",
+            "weight": "float64",
+            "date": "datetime64[ns]",
+            "market_index": "float64",
+            "quote_signal": "float64",
+            "posted_rate": "float64"
+        }
+    },
+    "module_2": {
+        "equipment_stats": [
+            {
+                "equipment": "Dry Van",
+                "avg_rate": 2271.54868612602,
+                "avg_rpm": 2.115400886847327,
+                "count": 27202
+            },
+            {
+                "equipment": "Flatbed",
+                "avg_rate": 2445.0872226665147,
+                "avg_rpm": 2.2947286337981336,
+                "count": 8753
+            },
+            {
+                "equipment": "Reefer",
+                "avg_rate": 2553.636938978829,
+                "avg_rpm": 2.3833764536690167,
+                "count": 12045
+            }
+        ],
+        "distance_corr": 0.9085191518300796,
+        "weight_corr": 0.034839864177600134
+    },
+    "module_3": {
+        "market_index_corr": 0.034165098295577644,
+        "quote_signal_corr": -0.03985797823788131,
+        "market_index_rpm_corr": 0.0834781175148741,
+        "quote_signal_rpm_corr": 0.049342214089282174
+    },
+    "module_4": {
+        "monthly_rpm": {
+            "1": 2.1002208158922437,
+            "2": 2.1228854480398427,
+            "3": 2.2061317077737113,
+            "4": 2.2103086817571396,
+            "5": 2.2601064958987447,
+            "6": 2.3324837814884014,
+            "7": 2.2559522403440386,
+            "8": 2.188584370966633,
+            "9": 2.2297249726276376,
+            "10": 2.2397625947405086
+        },
+        "dow_rpm": {
+            "0": 2.1963727426339115,
+            "1": 2.21343999833884,
+            "2": 2.2483825674625617,
+            "3": 2.2445920393421663,
+            "4": 2.2149104395841395,
+            "5": 2.1957472303347365,
+            "6": 2.1922509929387997
+        }
+    },
+    "module_5": {
+        "top_pickups": {
+            "Oklahoma City": 1242,
+            "Lexington": 1209,
+            "Bakersfield": 1193,
+            "Fort Wayne": 1170,
+            "Hartford": 1150
+        },
+        "top_deliveries": {
+            "Lexington": 1197,
+            "Fort Wayne": 1176,
+            "Baton Rouge": 1167,
+            "Bakersfield": 1156,
+            "Hartford": 1143
+        }
+    },
+    "module_6": {
+        "q1_rpm": 1.9869742539000856,
+        "q3_rpm": 2.342696485436716,
+        "outliers_count": 1297,
+        "outlier_percentage": 2.7020833333333334
+    }
+}

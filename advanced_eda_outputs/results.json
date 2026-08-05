@@ -1,0 +1,26 @@
+{
+    "module_7": {
+        "inbound_outbound_ratio_rpm_corr": 0.10426261329362273
+    },
+    "module_8": {
+        "distance_tier_rpm": {
+            "Local (<250)": 2.815324923357539,
+            "Short (250-500)": 2.475243100592661,
+            "Medium (500-1000)": 2.236443238367893,
+            "Long (1000+)": 2.042556503915742
+        }
+    },
+    "module_9": {
+        "count": 32,
+        "avg_rate": 856.5890625,
+        "avg_rpm": 2.35518972012348
+    },
+    "module_10": {
+        "market_index_rpm_corr_reefer": 0.08923977557731821,
+        "market_index_rpm_corr_van": 0.08032759574481511
+    },
+    "module_11": {
+        "daily_rpm_autocorr_lag1": 0.6914050964526045,
+        "daily_rpm_autocorr_lag7": 0.5957677815219521
+    }
+}

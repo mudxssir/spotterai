@@ -1,0 +1,11 @@
+{
+    "deadhead_risk_rpm_corr": 0.003352488419359015,
+    "direction_rpm": {
+        "East": 2.1749364550583774,
+        "North": 2.322653710590746,
+        "South": 2.355752851755478,
+        "West": 2.1745781517759797
+    },
+    "market_volatility_rpm_corr": 0.02310178203528682,
+    "payload_penalty_corr": -0.26020390719631054
+}

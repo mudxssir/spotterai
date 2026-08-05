@@ -1,0 +1,10 @@
+{
+    "target_skewness": 1.9023948792201815,
+    "avg_circuity_factor": 1.1946210477601122,
+    "circuity_rate_corr": 0.12216479805226593,
+    "pickup_clusters_count": 20,
+    "eom_avg_rpm": 2.234678169383225,
+    "non_eom_avg_rpm": 2.214675408102388,
+    "ccf_market_index_lag1": 0.5111882059157943,
+    "ccf_market_index_lag3": 0.3558677458083252
+}
